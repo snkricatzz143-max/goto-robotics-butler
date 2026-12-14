@@ -1,0 +1,10 @@
+waypoints:
+  home:    {x: 0.0, y: 0.0, yaw: 0.0}
+  kitchen: {x: 1.5, y: 1.0, yaw: 0.0}
+  table1:  {x: -1.5, y: 1.5, yaw: 0.0}
+  table2:  {x: -2.0, y: 0.0, yaw: 0.0}
+  table3:  {x: -1.5, y: -1.5, yaw: 0.0}
+
+settings:
+  confirmation_timeout: 10.0
+  require_confirmation: true

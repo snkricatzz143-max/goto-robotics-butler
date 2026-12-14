@@ -1,0 +1,5 @@
+<launch>
+  <node pkg="butler_robot" type="butler_node.py" name="butler_robot_node" output="screen">
+    <rosparam file="$(find butler_robot)/config/locations.yaml" command="load" />
+  </node>
+</launch>
